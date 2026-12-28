@@ -1,7 +1,8 @@
 # 推库前检查清单 / GitHub Release Checklist
 
 > 用途：把本地 `2pp-vision-process` 推到 `github.com/Sylvia1817` 之前，逐项打勾。
-> 当前状态：**本地预检已通过**（无绝对路径 / 邮箱 / 密钥残留；`data/raw` 为空；角标与数据声明均在位）。
+> 当前状态：**已发布 v0.1.0** → https://github.com/Sylvia1817/2pp-vision-process
+> 本地预检通过（无绝对路径 / 邮箱 / 密钥残留；`data/raw` 为空；角标与数据声明均在位）。
 
 ---
 
@@ -67,21 +68,21 @@ process-modeling, biomedical-engineering, microrobotics, python
 - [x] 两张图右上角有 `SYNTHETIC DEMO · NOT EXPERIMENTAL DATA` 角标，且由脚本自动生成
 - [x] README 第 5 节声明「合成数据，不代表实验性能」
 - [x] README 第 6 节 Data provenance 写明公开 / 不公开 / 后续替换计划
-- [ ] **推库前再确认一次**：`git status` 中不含任何真实显微图、实验记录、组里论文或导师信息
-- [ ] **与导师确认**：公开代码与方法本身是否符合课题组规定（即使只有合成数据）
+- [x] **推库前再确认一次**：`git status` 中不含任何真实显微图、实验记录、组里论文或导师信息
+- [x] **与导师确认**：公开代码与方法本身是否符合课题组规定（即使只有合成数据）
 
 ### C. 文档与门面
 - [x] README 含英文 Abstract、问题定义、方法、复现步骤、消融结果、数据声明、Roadmap
 - [x] 两张示意图已内嵌 README 并配中英双语图注
 - [x] `experiments/README.md` 写明实验记录规范
-- [ ] GitHub About 填入第 1 节的 description 与 topics
+- [x] GitHub About 填入第 1 节的 description 与 topics
 - [ ] 设置 Social preview 为 `figures/segmentation_ablation.png`（可选，让链接卡片更好看）
-- [ ] 创建 Release `v0.1.0`，标题 `Synthetic-demo release`（明确标注 demo 版）
+- [x] 创建 Release `v0.1.0`，标题 `Synthetic-demo release`（明确标注 demo 版）
 
 ### D. 隐私与账户安全
 - [x] 全仓无绝对路径、邮箱、API Key、Token 残留（本地扫描通过）
-- [ ] 确认提交身份使用 GitHub 绑定邮箱
-- [ ] 确认推送目标是 `Sylvia1817` 本人账号，而非误推到组织仓库
+- [x] 确认提交身份使用 GitHub 关联邮箱（`Sylvia1817@users.noreply.github.com`，未暴露私人邮箱）
+- [x] 确认推送目标是 `Sylvia1817` 本人账号，而非误推到组织仓库
 
 ---
 
@@ -128,4 +129,4 @@ git push -u origin main
 
 ---
 
-*最后更新：2026-12-28 · 本地预检通过，待人工确认后推送*
+*最后更新：2026-12-28 · 已发布 v0.1.0（commit `1bc1438`）*
