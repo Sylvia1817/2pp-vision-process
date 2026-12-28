@@ -1,0 +1,287 @@
+[
+  {
+    "task": "process_model",
+    "config_name": "full + Ridge",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "full",
+      "model": "Ridge",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.9683,
+      "mae_um": 0.024
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "full + RandomForest",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "full",
+      "model": "RandomForest",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.7331,
+      "mae_um": 0.0688
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "full + GradientBoosting",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "full",
+      "model": "GradientBoosting",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.6399,
+      "mae_um": 0.0831
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_power + Ridge",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_power",
+      "model": "Ridge",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.6985,
+      "mae_um": 0.0749
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_power + RandomForest",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_power",
+      "model": "RandomForest",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.203,
+      "mae_um": 0.126
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_power + GradientBoosting",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_power",
+      "model": "GradientBoosting",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.0072,
+      "mae_um": 0.1348
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_speed + Ridge",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_speed",
+      "model": "Ridge",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.9673,
+      "mae_um": 0.0251
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_speed + RandomForest",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_speed",
+      "model": "RandomForest",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.7052,
+      "mae_um": 0.0703
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_speed + GradientBoosting",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_speed",
+      "model": "GradientBoosting",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.5756,
+      "mae_um": 0.0825
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_interaction + Ridge",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_interaction",
+      "model": "Ridge",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.9672,
+      "mae_um": 0.0236
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_interaction + RandomForest",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_interaction",
+      "model": "RandomForest",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.6434,
+      "mae_um": 0.0796
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "no_interaction + GradientBoosting",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "no_interaction",
+      "model": "GradientBoosting",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.4607,
+      "mae_um": 0.096
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "power_only + Ridge",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "power_only",
+      "model": "Ridge",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.6753,
+      "mae_um": 0.0741
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "power_only + RandomForest",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "power_only",
+      "model": "RandomForest",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.4873,
+      "mae_um": 0.1005
+    }
+  },
+  {
+    "task": "process_model",
+    "config_name": "power_only + GradientBoosting",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24,
+      "target": "linewidth_um"
+    },
+    "config": {
+      "feature_mode": "power_only",
+      "model": "GradientBoosting",
+      "cv_folds": 5,
+      "seed": 42
+    },
+    "metrics": {
+      "r2": 0.183,
+      "mae_um": 0.1274
+    }
+  }
+]

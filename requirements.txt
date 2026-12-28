@@ -1,0 +1,10 @@
+# Core dependencies for baseline pipeline and trial run
+numpy>=1.24
+Pillow>=10.0
+scikit-image>=0.21
+pandas>=2.0
+scikit-learn>=1.3
+matplotlib>=3.7
+
+# Optional: only needed for U-Net training (src/segmentation/unet_baseline.py)
+# torch>=2.0

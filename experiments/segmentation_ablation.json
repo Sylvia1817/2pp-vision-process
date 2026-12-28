@@ -1,0 +1,116 @@
+[
+  {
+    "task": "segmentation",
+    "config_name": "raw_otsu",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": false,
+      "denoise_method": "none",
+      "use_clahe": false,
+      "threshold_offset": 0.0
+    },
+    "metrics": {
+      "dice_mean": 0.1465,
+      "iou_mean": 0.0792,
+      "linewidth_mae_um": 0.0938
+    }
+  },
+  {
+    "task": "segmentation",
+    "config_name": "bg_only",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": true,
+      "denoise_method": "none",
+      "use_clahe": false,
+      "threshold_offset": 0.0
+    },
+    "metrics": {
+      "dice_mean": 0.6117,
+      "iou_mean": 0.4889,
+      "linewidth_mae_um": 0.1354
+    }
+  },
+  {
+    "task": "segmentation",
+    "config_name": "bg_gaussian",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": true,
+      "denoise_method": "gaussian",
+      "use_clahe": false,
+      "threshold_offset": 0.0
+    },
+    "metrics": {
+      "dice_mean": 0.7426,
+      "iou_mean": 0.5916,
+      "linewidth_mae_um": 0.3073
+    }
+  },
+  {
+    "task": "segmentation",
+    "config_name": "bg_gaussian_thr",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": true,
+      "denoise_method": "gaussian",
+      "use_clahe": false,
+      "threshold_offset": 0.08
+    },
+    "metrics": {
+      "dice_mean": 0.9184,
+      "iou_mean": 0.8512,
+      "linewidth_mae_um": 0.0156
+    }
+  },
+  {
+    "task": "segmentation",
+    "config_name": "bg_median_thr",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": true,
+      "denoise_method": "median",
+      "use_clahe": false,
+      "threshold_offset": 0.08
+    },
+    "metrics": {
+      "dice_mean": 0.914,
+      "iou_mean": 0.844,
+      "linewidth_mae_um": 0.0312
+    }
+  },
+  {
+    "task": "segmentation",
+    "config_name": "bg_gaussian_clahe",
+    "data": {
+      "synthetic": true,
+      "n_samples": 24
+    },
+    "config": {
+      "use_bg": true,
+      "denoise_method": "gaussian",
+      "use_clahe": true,
+      "threshold_offset": 0.08
+    },
+    "metrics": {
+      "dice_mean": 0.3401,
+      "iou_mean": 0.2086,
+      "linewidth_mae_um": 0.0833
+    }
+  }
+]
